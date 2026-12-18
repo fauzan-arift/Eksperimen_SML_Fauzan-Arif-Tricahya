@@ -13,6 +13,7 @@ Data exploration and preprocessing for the Dicoding **Membangun Sistem Machine L
 │   └── diabetes.csv
 └── preprocessing/
     ├── Eksperimen_Fauzan-Arif-Tricahya.ipynb
+    ├── automate_Fauzan-Arif-Tricahya.py
     └── diabetes_preprocessing/
         ├── train_preprocessed.csv
         └── test_preprocessed.csv
@@ -30,7 +31,13 @@ Data exploration and preprocessing for the Dicoding **Membangun Sistem Machine L
 3. Save the output to `preprocessing/diabetes_preprocessing/`
 
 ## Run
+Notebook:
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 jupyter notebook preprocessing/Eksperimen_Fauzan-Arif-Tricahya.ipynb
+```
+
+Automated preprocessing (same steps as the notebook):
+```bash
+python preprocessing/automate_Fauzan-Arif-Tricahya.py
 ```
